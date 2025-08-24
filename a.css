@@ -1,0 +1,57 @@
+body {
+    background-color: #ffedb3;
+    font-family: "Comic Relief", system-ui;
+    margin: 0;
+    color: #f1c339;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-color: pink;
+}
+
+.navigation-link {
+    color: #f1c339;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 30px;
+
+}
+
+.navigation-link:hover {
+    text-decoration: none;
+    border-bottom: 2px solid #f1c339;
+    color: #8b6b02;
+    transition: 0.3s ease;
+}
+
+h5 {
+    color: #f1c339;
+    margin: 0;
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+h1.main a{
+    color: #f1c339;
+    text-align: center !important;
+    text-decoration: underline;
+    margin-left: 600px;
+
+}
+
+h1.main a:hover{
+  color: #cfb66c !important;
+} 
+
+h4.text1 a{
+    color: #8b6b02;
+}
+
+h3.title1{
+    margin: 500;
+}
